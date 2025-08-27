@@ -1,0 +1,130 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  height: 100%;
+  min-height: 100vh;
+  width: 100%;
+  background: linear-gradient(90deg, hsla(172, 85%, 74%, 1) 0%, hsla(319, 74%, 64%, 1) 100%);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu,
+    Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  display: flex;
+  justify-content: center;
+}
+main {
+  height: 100%;
+  width: 50vw;
+}
+#section-1 {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3rem;
+  padding: 1rem;
+
+  h1 {
+    font-size: 3rem;
+    color: rgb(137, 36, 232);
+  }
+
+  .input-div {
+    width: 100%;
+    position: relative;
+
+    input {
+      width: 100%;
+      padding: 1rem;
+      font-size: 2rem;
+      border-radius: 2rem;
+      border: none;
+      color: green;
+    }
+    input:focus {
+      border: none;
+      outline: none;
+    }
+
+    .add-btn {
+      position: absolute;
+      padding: 0.5rem 1rem;
+      right: 0;
+      border: none;
+      border-radius: 2rem;
+      background-color: #b3d0b3;
+
+      span {
+        font-size: 3rem;
+        color: green;
+      }
+    }
+  }
+}
+#line {
+  height: 2px;
+  width: 100%;
+  background-color: grey;
+}
+#section-2 {
+  margin-top: 1rem;
+  height: 100%;
+  width: 100%;
+
+  .todo {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    list-style: none;
+
+    li {
+      min-height: 80px;
+      height: fit-content;
+      background: radial-gradient(circle, hsla(228, 17%, 53%, 1) 0%, hsla(229, 28%, 88%, 1) 100%);
+      width: 90%;
+      border-radius: 2rem;
+      padding: 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+
+      .todos {
+        display: flex;
+        gap: 1rem;
+
+        p {
+          font-size: 1.1rem;
+        }
+      }
+      .li-btn {
+        display: flex;
+        gap: 1rem;
+
+        .edit {
+          background-color: transparent;
+          border: none;
+
+          span {
+            color: rgb(46, 46, 46);
+            font-weight: 100;
+          }
+        }
+        .delete {
+          background-color: transparent;
+          border: none;
+
+          span {
+            color: red;
+            font-weight: 100;
+          }
+        }
+      }
+    }
+  }
+}
